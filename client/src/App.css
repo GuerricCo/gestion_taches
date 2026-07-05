@@ -1,0 +1,118 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px;
+  font-family: system-ui, sans-serif;
+  color: #1a1a1a;
+}
+
+.app__overdue-count {
+  font-weight: 600;
+  color: #b91c1c;
+}
+
+.app__error {
+  color: #b91c1c;
+}
+
+.task-form__row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.task-form__row input[type='text'] {
+  flex: 1;
+  min-width: 160px;
+}
+
+.task-form input,
+.task-form select,
+.task-form button {
+  padding: 8px;
+  font-size: 14px;
+}
+
+.task-form__error {
+  color: #b91c1c;
+  margin: 4px 0 16px;
+}
+
+.status-filter {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.status-filter button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.status-filter button.active {
+  background: #1a1a1a;
+  color: white;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+}
+
+.task-item--overdue {
+  border-color: #b91c1c;
+  background: #fef2f2;
+}
+
+.task-item__main {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.task-item__priority {
+  font-size: 12px;
+  color: #555;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+.task-item__badge {
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #e5e7eb;
+}
+
+.task-item__badge--overdue {
+  background: #b91c1c;
+  color: white;
+}
+
+.task-item__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-list__empty {
+  color: #666;
+  font-style: italic;
+}

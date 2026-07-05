@@ -1,0 +1,11 @@
+node_modules/
+client/dist/
+*.sqlite
+*.sqlite-journal
+data/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+npm-debug.log*
+PROJET - Qualité logicielle & tests (1).pdf

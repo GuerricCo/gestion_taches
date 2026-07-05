@@ -1,0 +1,27 @@
+{
+  "name": "gestion-taches",
+  "version": "1.0.0",
+  "description": "Mini gestionnaire de taches - projet TDD (backend Express + SQLite)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "test": "npm run test:unit && npm run test:integration",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "e2e": "playwright test",
+    "e2e:install": "playwright install --with-deps chromium"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "concurrently": "^9.0.1",
+    "supertest": "^7.0.0",
+    "vitest": "^2.1.1"
+  }
+}
